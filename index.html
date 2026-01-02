@@ -1,0 +1,66 @@
+import React from "react";
+
+function App() {
+  return (
+    <div style={styles.container}>
+      <h1 style={styles.heading}>My Portfolio</h1>
+
+      <section>
+        <h2>About Me</h2>
+        <p>
+          My name is Nawaz Ali I am a web development student learning
+          React JS. This portfolio is created for academic purposes only.
+        </p>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>React JS</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <ul>
+          <li>Basic HTML Portfolio</li>
+          <li>CSS Assignment</li>
+          <li>JavaScript Task Manager</li>
+          <li>React Portfolio SPA</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>Email: nawazalisoomro250@gmail.com/p>
+        <p>Phone: 03073073645</p>
+      </section>
+
+      <footer style={styles.footer}>
+        <p>© 2025 Dummy Portfolio | Educational Use Only</p>
+      </footer>
+    </div>
+  );
+}
+
+const styles = {
+  container: {
+    fontFamily: "Arial",
+    padding: "20px",
+    backgroundColor: "#f2f2f2"
+  },
+  heading: {
+    textAlign: "center"
+  },
+  footer: {
+    marginTop: "30px",
+    textAlign: "center",
+    fontSize: "14px"
+  }
+};
+
+export default App;
+ 
